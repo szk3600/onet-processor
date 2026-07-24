@@ -1,0 +1,2893 @@
+{
+  "timestamp": "2026-07-23T09:36:14.886Z",
+  "totalFilesProcessed": 46,
+  "totalOccupationsFound": 1016,
+  "totalTasksFound": 18796,
+  "files": {
+    "job_zones.csv": {
+      "fileName": "job_zones.csv",
+      "rowCount": 923,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Job Zone",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Job Zone": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "specific_interest_areas.csv": {
+      "fileName": "specific_interest_areas.csv",
+      "rowCount": 73062,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "DS",
+        "OI"
+      ]
+    },
+    "career_interest_type_keywords.csv": {
+      "fileName": "career_interest_type_keywords.csv",
+      "rowCount": 75,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Keyword",
+        "Keyword Type"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Keyword": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Keyword Type": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "specific_interest_areas_to_career_interest_types.csv": {
+      "fileName": "specific_interest_areas_to_career_interest_types.csv",
+      "rowCount": 53,
+      "headers": [
+        "Specific Interest Areas Element ID",
+        "Specific Interest Areas Element Name",
+        "Career Interest Types Element ID",
+        "Career Interest Types Element Name"
+      ],
+      "columnAnomalies": {
+        "Specific Interest Areas Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Specific Interest Areas Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Career Interest Types Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Career Interest Types Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "education.csv": {
+      "fileName": "education.csv",
+      "rowCount": 11100,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 564,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 2720,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 7477,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 7477,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 2720,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RL"
+      ]
+    },
+    "work_context.csv": {
+      "fileName": "work_context.csv",
+      "rowCount": 297676,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 50958,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 912,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 71892,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 114452,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 114452,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 71037,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 297676,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "CX",
+        "CXP",
+        "CT",
+        "CTP"
+      ]
+    },
+    "essential_skills_to_work_activities.csv": {
+      "fileName": "essential_skills_to_work_activities.csv",
+      "rowCount": 110,
+      "headers": [
+        "Essential Skills Element ID",
+        "Essential Skills Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "columnAnomalies": {
+        "Essential Skills Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Essential Skills Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "emerging_tasks.csv": {
+      "fileName": "emerging_tasks.csv",
+      "rowCount": 328,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task",
+        "Category",
+        "Original Task ID",
+        "Original Task",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Original Task ID": {
+          "naCount": 0,
+          "emptyCount": 275,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Original Task": {
+          "naCount": 0,
+          "emptyCount": 275,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "work_context_categories.csv": {
+      "fileName": "work_context_categories.csv",
+      "rowCount": 281,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "CXP",
+        "CTP"
+      ]
+    },
+    "interests_illustrative_occupations.csv": {
+      "fileName": "interests_illustrative_occupations.csv",
+      "rowCount": 186,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Interest Type",
+        "O*NET-SOC Code",
+        "Title"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Interest Type": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "essential_skills.csv": {
+      "fileName": "essential_skills.csv",
+      "rowCount": 17880,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 8940,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "sample_of_reported_titles.csv": {
+      "fileName": "sample_of_reported_titles.csv",
+      "rowCount": 7953,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Reported Job Title",
+        "Shown in My Next Move"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Reported Job Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Shown in My Next Move": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "transferable_skills_to_work_context.csv": {
+      "fileName": "transferable_skills_to_work_context.csv",
+      "rowCount": 57,
+      "headers": [
+        "Transferable Skills Element ID",
+        "Transferable Skills Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "columnAnomalies": {
+        "Transferable Skills Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Transferable Skills Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "training_and_experience.csv": {
+      "fileName": "training_and_experience.csv",
+      "rowCount": 26025,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 563,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 6290,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 11912,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 11912,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 6290,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RW",
+        "PT",
+        "OJ"
+      ]
+    },
+    "interests_illustrative_activities.csv": {
+      "fileName": "interests_illustrative_activities.csv",
+      "rowCount": 188,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Interest Type",
+        "Activity"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Interest Type": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Activity": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "software_skills.csv": {
+      "fileName": "software_skills.csv",
+      "rowCount": 31821,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Workplace Example",
+        "Element ID",
+        "Element Name",
+        "Hot Technology",
+        "In Demand"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Workplace Example": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Hot Technology": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "In Demand": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "abilities_to_work_context.csv": {
+      "fileName": "abilities_to_work_context.csv",
+      "rowCount": 139,
+      "headers": [
+        "Abilities Element ID",
+        "Abilities Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "columnAnomalies": {
+        "Abilities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Abilities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "scales_reference.csv": {
+      "fileName": "scales_reference.csv",
+      "rowCount": 32,
+      "headers": [
+        "Scale ID",
+        "Scale Name",
+        "Minimum",
+        "Maximum"
+      ],
+      "columnAnomalies": {
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Minimum": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Maximum": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "AO",
+        "CF",
+        "CN",
+        "CT",
+        "CTP",
+        "CX",
+        "CXP",
+        "DR",
+        "DS",
+        "EX",
+        "FM",
+        "HW",
+        "IH",
+        "IJ",
+        "IP",
+        "LC",
+        "OI",
+        "OJ",
+        "PT",
+        "PX",
+        "RE",
+        "RL",
+        "RT",
+        "RW",
+        "SR",
+        "TI",
+        "VH",
+        "WI",
+        "WS"
+      ]
+    },
+    "transferable_skills.csv": {
+      "fileName": "transferable_skills.csv",
+      "rowCount": 44700,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 22350,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "gwas_to_iwas_to_dwas.csv": {
+      "fileName": "gwas_to_iwas_to_dwas.csv",
+      "rowCount": 2087,
+      "headers": [
+        "GWA Element ID",
+        "GWA Element Name",
+        "IWA Element ID",
+        "IWA Element Name",
+        "DWA Element ID",
+        "DWA Element Name"
+      ],
+      "columnAnomalies": {
+        "GWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "GWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "IWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "IWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "DWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "DWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "essential_skills_to_work_context.csv": {
+      "fileName": "essential_skills_to_work_context.csv",
+      "rowCount": 39,
+      "headers": [
+        "Essential Skills Element ID",
+        "Essential Skills Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "columnAnomalies": {
+        "Essential Skills Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Essential Skills Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "work_styles_to_work_context.csv": {
+      "fileName": "work_styles_to_work_context.csv",
+      "rowCount": 266,
+      "headers": [
+        "Work Styles Element ID",
+        "Work Styles Element Name",
+        "Work Context Element ID",
+        "Work Context Element Name"
+      ],
+      "columnAnomalies": {
+        "Work Styles Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Styles Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Context Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "education_categories.csv": {
+      "fileName": "education_categories.csv",
+      "rowCount": 12,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RL"
+      ]
+    },
+    "training_and_experience_categories.csv": {
+      "fileName": "training_and_experience_categories.csv",
+      "rowCount": 29,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RW",
+        "PT",
+        "OJ"
+      ]
+    },
+    "work_styles_to_work_activities.csv": {
+      "fileName": "work_styles_to_work_activities.csv",
+      "rowCount": 303,
+      "headers": [
+        "Work Styles Element ID",
+        "Work Styles Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "columnAnomalies": {
+        "Work Styles Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Styles Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "tasks_to_dwas.csv": {
+      "fileName": "tasks_to_dwas.csv",
+      "rowCount": 23850,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "DWA Element ID",
+        "DWA Element Name",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "DWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "DWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "abilities.csv": {
+      "fileName": "abilities.csv",
+      "rowCount": 92976,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 46488,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "job_zone_reference.csv": {
+      "fileName": "job_zone_reference.csv",
+      "rowCount": 4,
+      "headers": [
+        "Job Zone",
+        "Name",
+        "Experience",
+        "Education",
+        "Job Training",
+        "Examples",
+        "SVP Range"
+      ],
+      "columnAnomalies": {
+        "Job Zone": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Experience": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Education": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Job Training": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Examples": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "SVP Range": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "related_occupations.csv": {
+      "fileName": "related_occupations.csv",
+      "rowCount": 18460,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Related O*NET-SOC Code",
+        "Related Title",
+        "Relatedness Tier",
+        "Index"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Related O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Related Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Relatedness Tier": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Index": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "abilities_to_work_activities.csv": {
+      "fileName": "abilities_to_work_activities.csv",
+      "rowCount": 381,
+      "headers": [
+        "Abilities Element ID",
+        "Abilities Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "columnAnomalies": {
+        "Abilities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Abilities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "level_scale_anchors.csv": {
+      "fileName": "level_scale_anchors.csv",
+      "rowCount": 483,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Anchor Value",
+        "Anchor Description"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Anchor Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Anchor Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "occupation_data.csv": {
+      "fileName": "occupation_data.csv",
+      "rowCount": 1016,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Description"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "gwas_to_iwas.csv": {
+      "fileName": "gwas_to_iwas.csv",
+      "rowCount": 332,
+      "headers": [
+        "GWA Element ID",
+        "GWA Element Name",
+        "IWA Element ID",
+        "IWA Element Name"
+      ],
+      "columnAnomalies": {
+        "GWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "GWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "IWA Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "IWA Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "content_model_reference.csv": {
+      "fileName": "content_model_reference.csv",
+      "rowCount": 3006,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Description"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Description": {
+          "naCount": 0,
+          "emptyCount": 2419,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "task_categories.csv": {
+      "fileName": "task_categories.csv",
+      "rowCount": 7,
+      "headers": [
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Category Description"
+      ],
+      "columnAnomalies": {
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category Description": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "task_ratings.csv": {
+      "fileName": "task_ratings.csv",
+      "rowCount": 161559,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "Scale ID",
+        "Scale Name",
+        "Category",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Category": {
+          "naCount": 0,
+          "emptyCount": 35902,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 3105,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 42822,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 54375,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 54375,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 41121,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RT"
+      ]
+    },
+    "task_statements.csv": {
+      "fileName": "task_statements.csv",
+      "rowCount": 18796,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Task ID",
+        "Task",
+        "Task Type",
+        "Incumbents Responding",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Task Type": {
+          "naCount": 0,
+          "emptyCount": 845,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Incumbents Responding": {
+          "naCount": 0,
+          "emptyCount": 1190,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "transferable_skills_to_work_activities.csv": {
+      "fileName": "transferable_skills_to_work_activities.csv",
+      "rowCount": 122,
+      "headers": [
+        "Transferable Skills Element ID",
+        "Transferable Skills Element Name",
+        "Work Activities Element ID",
+        "Work Activities Element Name"
+      ],
+      "columnAnomalies": {
+        "Transferable Skills Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Transferable Skills Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Work Activities Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "work_styles.csv": {
+      "fileName": "work_styles.csv",
+      "rowCount": 37422,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "DR",
+        "WI"
+      ]
+    },
+    "career_interest_types.csv": {
+      "fileName": "career_interest_types.csv",
+      "rowCount": 8307,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "OI",
+        "IH"
+      ]
+    },
+    "work_activities.csv": {
+      "fileName": "work_activities.csv",
+      "rowCount": 73308,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 1312,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 18532,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 18550,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 18550,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 17302,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 36654,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "job_titles.csv": {
+      "fileName": "job_titles.csv",
+      "rowCount": 57543,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Job Title",
+        "Short Title",
+        "Source(s)"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Job Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Short Title": {
+          "naCount": 0,
+          "emptyCount": 53404,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Source(s)": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "survey_booklet_locations.csv": {
+      "fileName": "survey_booklet_locations.csv",
+      "rowCount": 211,
+      "headers": [
+        "Element ID",
+        "Element Name",
+        "Survey Item Number",
+        "Scale ID",
+        "Scale Name"
+      ],
+      "columnAnomalies": {
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Survey Item Number": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": [
+        "RL",
+        "RW",
+        "PT",
+        "OJ",
+        "CF",
+        "CN",
+        "IJ",
+        "RE",
+        "PX",
+        "TI",
+        "SR",
+        "IP",
+        "FM",
+        "AO",
+        "LC",
+        "WS",
+        "HW"
+      ]
+    },
+    "occupation_level_metadata.csv": {
+      "fileName": "occupation_level_metadata.csv",
+      "rowCount": 32202,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Item",
+        "Response",
+        "N",
+        "Percent",
+        "Date"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Item": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Response": {
+          "naCount": 0,
+          "emptyCount": 4638,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 3760,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Percent": {
+          "naCount": 0,
+          "emptyCount": 878,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "soc_2018_definitions.csv": {
+      "fileName": "soc_2018_definitions.csv",
+      "rowCount": 1447,
+      "headers": [
+        "SOC Group",
+        "SOC Code",
+        "SOC Title",
+        "SOC Definition"
+      ],
+      "columnAnomalies": {
+        "SOC Group": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "SOC Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "SOC Definition": {
+          "naCount": 0,
+          "emptyCount": 580,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    },
+    "knowledge.csv": {
+      "fileName": "knowledge.csv",
+      "rowCount": 59004,
+      "headers": [
+        "O*NET-SOC Code",
+        "Title",
+        "Element ID",
+        "Element Name",
+        "Scale ID",
+        "Scale Name",
+        "Data Value",
+        "N",
+        "Standard Error",
+        "Lower CI Bound",
+        "Upper CI Bound",
+        "Recommend Suppress",
+        "Not Relevant",
+        "Date",
+        "Domain Source"
+      ],
+      "columnAnomalies": {
+        "O*NET-SOC Code": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Title": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Element Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale ID": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Scale Name": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Data Value": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "N": {
+          "naCount": 0,
+          "emptyCount": 1056,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Standard Error": {
+          "naCount": 0,
+          "emptyCount": 14916,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Lower CI Bound": {
+          "naCount": 0,
+          "emptyCount": 15604,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Upper CI Bound": {
+          "naCount": 0,
+          "emptyCount": 15604,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Recommend Suppress": {
+          "naCount": 0,
+          "emptyCount": 13926,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Not Relevant": {
+          "naCount": 0,
+          "emptyCount": 29502,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Date": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        },
+        "Domain Source": {
+          "naCount": 0,
+          "emptyCount": 0,
+          "nanCount": 0,
+          "specialCharCount": 0
+        }
+      },
+      "orphanedRowsCount": 0,
+      "unknownScales": []
+    }
+  },
+  "foreignKeyErrors": {
+    "orphanedOccupations": {},
+    "orphanedTasks": {}
+  },
+  "summary": {
+    "status": "HEALTHY",
+    "message": "All files scanned successfully."
+  }
+}
